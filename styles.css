@@ -1,1 +1,88 @@
-/*  your css code here. If applicable */
+body {
+    background-color: #f6f6f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Left Section */
+
+.left {
+    width: 450px;
+    margin-top: 70px;
+    display: inline-block;
+}
+
+.left img {
+    width: 450px;
+}
+
+.left p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Right Section */
+
+.right {
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #ccc;
+    padding-bottom: 20px;
+}
+
+/* Login Form */
+
+form {
+    display: flex;
+    width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px #ccc;
+    flex-direction: column;
+    gap: 10px;
+    clip-path: inset(0);
+}
+
+/* Input Fields */
+
+input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* Login Button */
+
+button {
+    background-color: #1877f2;
+    border-radius: 5px;
+    padding: 10px 20px;
+    width: 100%;
+    border: none;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Forgotten Account Link */
+
+a {
+    text-decoration: none;
+    color: #1877f2;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Create Account Button */
+
+.signup {
+    background-color: #42b72a;
+    display: block;
+    width: calc(100% - 40px);
+    margin: 0 auto;
+}
